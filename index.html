@@ -1,0 +1,366 @@
+<!DOCTYPE html>
+<html lang="en" class="no-js">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Gayathri Balamurugan | Java Developer Portfolio</title>
+  <meta name="description" content="Portfolio of Gayathri Balamurugan, a final-year B.Tech IT student and aspiring Java Full Stack Developer from Madurai." />
+
+  <!-- Google Fonts: Playfair Display (headings) + Poppins (body) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ============ NAVIGATION BAR ============ -->
+  <header class="navbar" id="navbar">
+    <div class="container nav-inner">
+      <a href="#home" class="logo">G<span>.</span>B</a>
+
+      <nav>
+        <ul class="nav-links" id="navLinks">
+          <li><a href="#home">Home</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#skills">Skills</a></li>
+          <li><a href="#education">Education</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#internship">Internship</a></li>
+          <li><a href="#certifications">Certifications</a></li>
+          <li><a href="#resume">Resume</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+
+      <!-- Hamburger button (only visible on mobile) -->
+      <button class="menu-btn" id="menuBtn" aria-label="Toggle menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- ============ 1. HOME ============ -->
+    <section id="home" class="hero">
+      <div class="container hero-inner">
+        <div class="hero-text reveal">
+          <p class="eyebrow">Hello, I'm</p>
+          <h1>Gayathri <span class="gold-text">Balamurugan</span></h1>
+          <h2 class="typing">I'm a <span id="typedText" class="gold-text"></span><span class="cursor">|</span></h2>
+          <p class="hero-desc">
+            Final-year B.Tech Information Technology student interested in Java and
+            full-stack application development, based in Madurai, Tamil Nadu.
+          </p>
+          <div class="hero-buttons">
+            <a href="#projects" class="btn btn-gold">View Projects</a>
+            <a href="#resume" class="btn btn-outline">Download Resume</a>
+            <a href="#contact" class="btn btn-ghost">Contact Me</a>
+          </div>
+          <div class="socials">
+            <a href="https://github.com/GayathriBalamurugan7" target="_blank" rel="noopener" aria-label="GitHub">
+              <svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor"><path d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.91.58.1.79-.25.79-.56v-2c-3.2.7-3.87-1.37-3.87-1.37-.52-1.33-1.28-1.69-1.28-1.69-1.04-.71.08-.7.08-.7 1.15.08 1.76 1.18 1.76 1.18 1.03 1.76 2.69 1.25 3.35.96.1-.74.4-1.25.73-1.54-2.55-.29-5.24-1.28-5.24-5.69 0-1.26.45-2.28 1.18-3.09-.12-.29-.51-1.46.11-3.05 0 0 .97-.31 3.17 1.18a11 11 0 0 1 5.78 0c2.2-1.49 3.17-1.18 3.17-1.18.62 1.59.23 2.76.11 3.05.74.81 1.18 1.83 1.18 3.09 0 4.42-2.69 5.39-5.25 5.68.41.36.78 1.06.78 2.14v3.17c0 .31.21.67.8.56A11.5 11.5 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5Z"/></svg>
+            </a>
+            <a href="mailto:gayathribalamurugan2005a@gmail.com" aria-label="Email">
+              <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>
+            </a>
+            <a href="tel:+918825484325" aria-label="Phone">
+              <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2Z"/></svg>
+            </a>
+            <!-- LinkedIn: add your profile link here when ready:
+            <a href="YOUR_LINKEDIN_URL" target="_blank" rel="noopener" aria-label="LinkedIn">...</a> -->
+          </div>
+        </div>
+
+        <!-- Profile card (initials). To use a photo, replace the .avatar div with: <img src="assets/photo.jpg" alt="Gayathri" /> -->
+        <div class="hero-card reveal">
+          <div class="avatar">GB</div>
+          <h3>Java Software Developer</h3>
+          <p>Madurai, Tamil Nadu, India</p>
+          <ul class="mini-stats">
+            <li><strong>8.3</strong><span>CGPA</span></li>
+            <li><strong>2027</strong><span>Graduating</span></li>
+            <li><strong>2</strong><span>Projects</span></li>
+          </ul>
+        </div>
+      </div>
+      <a href="#about" class="scroll-down" aria-label="Scroll down">&#8964;</a>
+    </section>
+
+    <!-- ============ 2. ABOUT ME ============ -->
+    <section id="about" class="section">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="eyebrow">Get to know me</p>
+          <h2>About <span class="gold-text">Me</span></h2>
+        </div>
+        <div class="about-grid">
+          <div class="card reveal">
+            <h3>Profile</h3>
+            <p>
+              I am a final-year B.Tech Information Technology student at
+              Pandian Saraswathi Yadav Engineering College. I am interested in
+              Java software development and building web applications.
+            </p>
+            <p>
+              I enjoy turning ideas into working applications, from REST APIs and
+              databases on the backend to responsive interfaces on the frontend.
+            </p>
+          </div>
+          <div class="card reveal">
+            <h3>Career Objective</h3>
+            <p>
+              To begin my career as a Java Developer, apply my technical knowledge,
+              improve through practical experience, and contribute to software
+              development projects.
+            </p>
+            <ul class="info-list">
+              <li><b>Location</b> Madurai, Tamil Nadu</li>
+              <li><b>Focus</b> Java Full Stack Development</li>
+              <li><b>Status</b> Open to fresher opportunities</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 3. TECHNICAL SKILLS ============ -->
+    <section id="skills" class="section alt">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="eyebrow">What I work with</p>
+          <h2>Technical <span class="gold-text">Skills</span></h2>
+        </div>
+        <div class="skills-grid">
+          <div class="skill-card reveal">
+            <h3>Programming</h3>
+            <div class="tags"><span>Java</span><span>SQL</span><span>JavaScript</span></div>
+          </div>
+          <div class="skill-card reveal">
+            <h3>Backend</h3>
+            <div class="tags"><span>Core Java</span><span>Advanced Java</span><span>Spring Boot</span><span>REST APIs</span></div>
+          </div>
+          <div class="skill-card reveal">
+            <h3>Frontend</h3>
+            <div class="tags"><span>HTML5</span><span>CSS3</span><span>Bootstrap</span><span>React JS</span></div>
+          </div>
+          <div class="skill-card reveal">
+            <h3>Database</h3>
+            <div class="tags"><span>MySQL</span><span>MongoDB</span></div>
+          </div>
+          <div class="skill-card reveal">
+            <h3>ORM</h3>
+            <div class="tags"><span>Hibernate</span></div>
+          </div>
+          <div class="skill-card reveal">
+            <h3>Security</h3>
+            <div class="tags"><span>Spring Security</span><span>JWT Authentication</span></div>
+          </div>
+          <div class="skill-card reveal">
+            <h3>Tools</h3>
+            <div class="tags"><span>Git</span><span>GitHub</span><span>VS Code</span><span>IntelliJ IDEA</span></div>
+          </div>
+          <div class="skill-card reveal">
+            <h3>Core Concepts</h3>
+            <div class="tags"><span>OOP</span><span>DSA</span><span>DBMS</span><span>Computer Networks</span></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 4. EDUCATION ============ -->
+    <section id="education" class="section">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="eyebrow">My academic journey</p>
+          <h2><span class="gold-text">Education</span></h2>
+        </div>
+        <div class="timeline">
+          <div class="timeline-item reveal">
+            <span class="dot"></span>
+            <div class="card">
+              <span class="date">2023 – 2027</span>
+              <h3>B.Tech – Information Technology</h3>
+              <p>Pandian Saraswathi Yadav Engineering College</p>
+              <span class="badge">CGPA: 8.3 / 10</span>
+            </div>
+          </div>
+          <div class="timeline-item reveal">
+            <span class="dot"></span>
+            <div class="card">
+              <span class="date">2022 – 2023</span>
+              <h3>12th Grade</h3>
+              <p>E.V.R. Nagammaiyar Corporation Girls Higher Secondary School</p>
+              <span class="badge">87%</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 5. PROJECTS ============ -->
+    <section id="projects" class="section alt">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="eyebrow">What I've built</p>
+          <h2>My <span class="gold-text">Projects</span></h2>
+        </div>
+        <div class="projects-grid">
+
+          <article class="project-card reveal">
+            <div class="project-top">
+              <span class="project-num">01</span>
+              <span class="badge">Full Stack</span>
+            </div>
+            <h3>Madurai Bus Connect</h3>
+            <p>
+              Full-stack bus service application with REST API development and
+              CRUD operations. Includes JWT authentication and role-based access,
+              a MySQL database, and a responsive React frontend.
+            </p>
+            <div class="tags small">
+              <span>Java</span><span>Spring Boot</span><span>Spring Security</span><span>JWT</span>
+              <span>Hibernate</span><span>REST API</span><span>MySQL</span><span>React JS</span>
+            </div>
+            <!-- TODO: replace the link below with the exact repository URL, e.g. https://github.com/GayathriBalamurugan7/madurai-bus-connect -->
+            <a class="link" href="https://github.com/GayathriBalamurugan7" target="_blank" rel="noopener">View on GitHub &rarr;</a>
+          </article>
+
+          <article class="project-card reveal">
+            <div class="project-top">
+              <span class="project-num">02</span>
+              <span class="badge">Frontend</span>
+            </div>
+            <h3>Personal Portfolio Website</h3>
+            <p>
+              Responsive website with interactive elements to showcase skills and projects.
+            </p>
+            <div class="tags small">
+              <span>HTML5</span><span>CSS3</span><span>JavaScript</span><span>Git</span><span>GitHub</span>
+            </div>
+            <!-- TODO: replace with the exact repository URL -->
+            <a class="link" href="https://github.com/GayathriBalamurugan7" target="_blank" rel="noopener">View on GitHub &rarr;</a>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 6. INTERNSHIP / TRAINING ============ -->
+    <section id="internship" class="section">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="eyebrow">Hands-on experience</p>
+          <h2>Internship / <span class="gold-text">Training</span></h2>
+        </div>
+        <div class="card intern-card reveal">
+          <div class="intern-head">
+            <div>
+              <h3>Java Developer Intern</h3>
+              <p class="org">Astrobyte Technologies, Madurai</p>
+            </div>
+            <span class="badge">Internship &amp; Training</span>
+          </div>
+          <ul class="check-list">
+            <li>Practical Java programming training</li>
+            <li>Core Java and OOP concepts</li>
+            <li>Building and testing programs</li>
+            <li>SQL database experience</li>
+            <li>Git and GitHub version control</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 7. CERTIFICATIONS ============ -->
+    <section id="certifications" class="section alt">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="eyebrow">Learning &amp; credentials</p>
+          <h2><span class="gold-text">Certifications</span></h2>
+        </div>
+        <div class="card cert-card reveal">
+          <div class="cert-icon">&#127942;</div>
+          <div>
+            <h3>Data Analytics</h3>
+            <p>National Institute of Technology (NIT), Tiruchirappalli</p>
+            <!-- TODO: add your certificate file or verified link, e.g. href="assets/data-analytics-certificate.pdf" -->
+            <!-- <a class="link" href="assets/data-analytics-certificate.pdf" target="_blank">View Certificate &rarr;</a> -->
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 8. RESUME DOWNLOAD ============ -->
+    <section id="resume" class="section">
+      <div class="container">
+        <div class="resume-box reveal">
+          <h2>Want the <span class="gold-text">full picture?</span></h2>
+          <p>Download my resume to see my education, skills, projects and training in one page.</p>
+          <!-- Put your resume PDF in the "assets" folder with this exact name (or change the name here) -->
+          <a href="assets/Gayathri_Balamurugan_Resume.pdf" download class="btn btn-gold btn-lg">&#11015; Download My Resume</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 9. CONTACT ME ============ -->
+    <section id="contact" class="section alt">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="eyebrow">Let's work together</p>
+          <h2>Contact <span class="gold-text">Me</span></h2>
+        </div>
+        <div class="contact-grid">
+          <div class="contact-info reveal">
+            <a class="contact-item" href="mailto:gayathribalamurugan2005a@gmail.com">
+              <span class="ci-icon">&#9993;</span>
+              <div><small>Email</small><span>gayathribalamurugan2005a@gmail.com</span></div>
+            </a>
+            <a class="contact-item" href="tel:+918825484325">
+              <span class="ci-icon">&#9742;</span>
+              <div><small>Phone</small><span>+91 8825484325</span></div>
+            </a>
+            <a class="contact-item" href="https://github.com/GayathriBalamurugan7" target="_blank" rel="noopener">
+              <span class="ci-icon">&lt;/&gt;</span>
+              <div><small>GitHub</small><span>GayathriBalamurugan7</span></div>
+            </a>
+            <div class="contact-item">
+              <span class="ci-icon">&#9906;</span>
+              <div><small>Location</small><span>Madurai, Tamil Nadu, India</span></div>
+            </div>
+          </div>
+
+          <!-- This form opens the visitor's email app with the message filled in -->
+          <form class="contact-form reveal" id="contactForm" novalidate>
+            <label for="name">Your Name</label>
+            <input type="text" id="name" placeholder="Enter your name" required />
+
+            <label for="email">Your Email</label>
+            <input type="email" id="email" placeholder="Enter your email" required />
+
+            <label for="message">Message</label>
+            <textarea id="message" rows="5" placeholder="How can I help you?" required></textarea>
+
+            <p class="form-note" id="formNote" role="alert"></p>
+            <button type="submit" class="btn btn-gold">Send Message</button>
+          </form>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <p>&copy; <span id="year"></span> Gayathri Balamurugan. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <!-- Back to top button -->
+  <button class="to-top" id="toTop" aria-label="Back to top">&#8593;</button>
+
+  <script src="script.js"></script>
+</body>
+</html>
